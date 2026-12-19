@@ -1,0 +1,16 @@
+{
+  "name": "vezeon-web",
+  "version": "1.0.0",
+  "description": "Professional 3D website for Vezeon Pvt LTD — a technology company specializing in websites and applications.",
+  "main": "script.js",
+  "scripts": {
+    "deploy": "wrangler pages deploy . --project-name=vezeon --branch=main --commit-dirty=true"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "wrangler": "^4.123.0"
+  }
+}
